@@ -1,1 +1,1 @@
-Welcome to the seven wiki!
+7
